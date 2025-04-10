@@ -1,7 +1,7 @@
 # 👋🏼 Welcome to the Sync2K wiki!
 
 ### Category Key
-- [Click Here]()
+- [Click Here](https://github.com/doublesync/SyncSuite/wiki/Category-Key)
 
 ### Value Key
 - [Click Here]()
