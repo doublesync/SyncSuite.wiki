@@ -1,4 +1,4 @@
-### Vitals:
+### Vitals
 
 `Face ID`
 `Portrait ID`
@@ -11,7 +11,7 @@
 `Play Type 3`
 `Play Type 4`
 
-### Attributes:
+### Attributes
 
 `Driving Layup`
 `Post Fade`
@@ -66,7 +66,7 @@
 `Right Foot Durability`
 `Miscanellous Durability`
 
-### Badges:
+### Badges
 
 `Float Game`
 `Posterizer`
@@ -124,7 +124,7 @@
 `Enforcer`
 `Work Ethic`
 
-### Tendencies:
+### Tendencies
 
 `Contested Jumper Mid`
 `Contested Jumper 3pt`
@@ -226,7 +226,7 @@
 `Foul`
 `Hard Foul`
 
-### Signatures:
+### Signatures
 
 `Jumpshot Base`
 `Release 1`
@@ -278,7 +278,7 @@
 `Dunk Emotion`
 `Chew Gum`
 
-### Gear:
+### Gear
 
 `Shoe Home`
 `Shoe Away`
@@ -293,7 +293,7 @@
 `Shorts Home Color`
 `Shorts Away Color`
 
-### Hotzones:
+### Hotzones
 
 `Under Basket`
 `Close Left`
@@ -310,7 +310,7 @@
 `Three Right-Center`
 `Three Right`
 
-### Accessories:
+### Accessories
 
 `Headband`
 `Headband Logo`
@@ -375,7 +375,7 @@
 `Leg Frequency Paired`
 `Knee Frequency Paired`
 
-### Vitals:
+### Vitals
 
 `Face ID`
 `Portrait ID`
@@ -388,7 +388,7 @@
 `Play Type 3`
 `Play Type 4`
 
-### Attributes:
+### Attributes
 
 `Driving Layup`
 `Post Fade`
@@ -443,7 +443,7 @@
 `Right Foot Durability`
 `Miscanellous Durability`
 
-### Badges:
+### Badges
 
 `Float Game`
 `Posterizer`
@@ -501,7 +501,7 @@
 `Enforcer`
 `Work Ethic`
 
-### Tendencies:
+### Tendencies
 
 `Contested Jumper Mid`
 `Contested Jumper 3pt`
@@ -603,7 +603,7 @@
 `Foul`
 `Hard Foul`
 
-### Signatures:
+### Signatures
 
 `Jumpshot Base`
 `Release 1`
@@ -655,7 +655,7 @@
 `Dunk Emotion`
 `Chew Gum`
 
-### Gear:
+### Gear
 
 `Shoe Home`
 `Shoe Away`
@@ -670,7 +670,7 @@
 `Shorts Home Color`
 `Shorts Away Color`
 
-### Hotzones:
+### Hotzones
 
 `Under Basket`
 `Close Left`
@@ -687,7 +687,7 @@
 `Three Right-Center`
 `Three Right`
 
-### Accessories:
+### Accessories
 
 `Headband`
 `Headband Logo`
