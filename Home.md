@@ -4,4 +4,4 @@
 - [Click Here](https://github.com/doublesync/SyncSuite/wiki/Category-Key)
 
 ### Value Key
-- [Click Here]()
+- [Click Here](https://github.com/doublesync/SyncSuite/wiki/Value-Key)
