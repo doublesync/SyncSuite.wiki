@@ -149,7 +149,7 @@
 `Shot 3pt Right`
 `Shot 3pt Right Center`
 `Shot Under Basket`
-`Spin Jumper`
+`Spin Jumper Tendency`
 `Spot Up Shot Mid`
 `Spot Up Shot 3pt`
 `Step Through Shot`
