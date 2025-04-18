@@ -203,7 +203,7 @@
 `Post Fade Left`
 `Post Fade Right`
 `Post Up And Under`
-`Post Hop Shot`
+`Post Hop Shot Tendency`
 `Post Step Back Shot`
 `Post Drive`
 `Post Spin`
